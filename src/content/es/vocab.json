@@ -2051,7 +2051,7 @@
         "lijevo"
       ]
     },
-    "pos": "adverb",
+    "pos": "noun",
     "tags": [
       "travel"
     ],
@@ -2078,7 +2078,7 @@
         "desno"
       ]
     },
-    "pos": "adverb",
+    "pos": "noun",
     "tags": [
       "travel"
     ],
@@ -3988,16 +3988,19 @@
         "morning"
       ],
       "it": [
-        "domani"
+        "domani",
+        "mattina"
       ],
       "fr": [
-        "demain"
+        "demain",
+        "matin"
       ],
       "de": [
         "morgen"
       ],
       "hr": [
-        "sutra"
+        "sutra",
+        "jutro"
       ]
     },
     "pos": "adverb",
@@ -6312,8 +6315,8 @@
     "term": "cambio",
     "translations": {
       "en": [
-        "exchange",
-        "return"
+        "change",
+        "exchange"
       ],
       "fr": [
         "échange"
@@ -6910,7 +6913,6 @@
     "term": "correr",
     "translations": {
       "en": [
-        "running",
         "to run"
       ],
       "it": [
@@ -6926,7 +6928,7 @@
         "trčati"
       ]
     },
-    "pos": "noun",
+    "pos": "verb",
     "tags": [
       "sports-hobbies"
     ],
@@ -10391,7 +10393,7 @@
         "kochen"
       ],
       "hr": [
-        "kuhati"
+        "kipjeti"
       ]
     },
     "pos": "verb",
@@ -12504,7 +12506,7 @@
         "Freundin"
       ],
       "hr": [
-        "cura"
+        "djevojka"
       ]
     },
     "pos": "noun",
@@ -21647,7 +21649,7 @@
         "quando"
       ],
       "de": [
-        "wann"
+        "wenn"
       ],
       "hr": [
         "kada"
